@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COAL Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div><p class="eyebrow">COAL PROJECT · CALCULATOR GUI</p><h1>Calculator</h1>
+    <p>A simple interface for basic arithmetic operations.</p></div>
+    <div class="screen" aria-live="polite"><small id="status">READY</small><strong id="display">0</strong></div>
+  </header>
+  <section class="panel">
+    <label for="first">First number</label><input id="first" type="number" step="any" placeholder="Enter first number">
+    <label for="second">Second number</label><input id="second" type="number" step="any" placeholder="Enter second number">
+    <div class="buttons">
+      <button data-op="add">Addition +</button><button data-op="subtract">Subtraction −</button>
+      <button data-op="multiply">Multiplication ×</button><button data-op="divide">Division ÷</button>
+    </div>
+    <button id="clear" class="clear">Clear / Reset</button>
+    <p id="message" role="status">Choose an operation to calculate.</p>
+  </section>
+  <footer>Browser GUI demonstration. The EMU8086 Assembly source is provided separately in <code>src/calculator.asm</code>.</footer>
+</main>
+<script src="script.js"></script>
+</body></html>

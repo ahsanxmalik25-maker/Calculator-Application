@@ -1,0 +1,2 @@
+# No external packages are required for the HTML/CSS/JavaScript GUI.
+# Assembly source is intended for EMU8086 / a compatible 8086 DOS environment.

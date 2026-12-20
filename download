@@ -1,0 +1,12 @@
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Compiled Assembly outputs and temporary files
+*.com
+*.exe
+*.obj
+*.bin
+*.log
